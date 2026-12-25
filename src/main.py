@@ -29,7 +29,7 @@ from src.optimizer import (
 )
 from src.xp_model import HORIZON_WEIGHTS, build_player_projections
 
-DEFAULT_TEAM_ID = 281854
+DEFAULT_TEAM_ID = 2818541
 DEFAULT_OVERRIDES_PATH = Path("config/my_team_overrides.json")
 DEFAULT_OUTPUT_PATH = Path("output/gameweek_brief.json")
 DEFAULT_HORIZON = 5
@@ -269,7 +269,7 @@ def is_gw_already_generated(output_path: Path, target_gw: int) -> bool:
         return False
 
 
-def format_brief_markdown(brief: dict[str, Any]) -> str:
+def format_brief_markdown(brief: dict[str, Any], team_label: str = "") -> str:
     """Muotoilee tiiviin Markdown-yhteenvedon GitHub Actions Step Summarya varten."""
     meta = brief["meta"]
     xi = brief["current_xi"]
@@ -279,8 +279,9 @@ def format_brief_markdown(brief: dict[str, Any]) -> str:
     caps = brief["captain_options"]
 
     rec = "ROLL" if meta["roll_recommendation"] else "SIIRTO"
+    heading = f"## FPL GW{meta['gw']} Brief" + (f" – {team_label}" if team_label else "")
     lines = [
-        f"## FPL GW{meta['gw']} Brief",
+        heading,
         "",
         f"- **XI xP (GW{meta['gw']}):** `{xi['total_xp_gw1']}` | **Kapteeni:** `{xi['captain']}` (VC: `{xi['vice_captain']}`)",
         f"- **Pankki:** `£{meta['bank']}m` | **Vapaat siirrot:** `{meta['free_transfers']}` | **Suositus:** **{rec}**",
@@ -426,7 +427,16 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
 
     fixtures = client.fetch_fixtures()
     picks_data = client.fetch_entry_picks(team_id=team_id, gw=bootstrap.current_gw)
+    if (picks_data.active_chip or "").lower() == "freehit" and bootstrap.current_gw > 1:
+        # Free Hit -kierroksen jälkeen pysyvä joukkue palautuu edelliseltä kierrokselta
+        picks_data = client.fetch_entry_picks(team_id=team_id, gw=bootstrap.current_gw - 1)
     transfers = client.fetch_entry_transfers(team_id=team_id)
+    team_name, manager_name = client.fetch_entry_summary_optional(team_id)
+    team_label = (
+        f"{team_name} ({manager_name}, #{team_id})"
+        if team_name and manager_name
+        else (f"{team_name} (#{team_id})" if team_name else f"#{team_id}")
+    )
 
     # Päättele vapaat siirrot, ellei niitä ole ylikirjoitettu
     if args.free_transfers is not None:
@@ -468,12 +478,12 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     if args.summary_md is not None:
         args.summary_md.parent.mkdir(parents=True, exist_ok=True)
         with args.summary_md.open("a", encoding="utf-8") as fh:
-            fh.write(format_brief_markdown(brief) + "\n")
+            fh.write(format_brief_markdown(brief, team_label=team_label) + "\n")
 
     meta = brief["meta"]
     xi = brief["current_xi"]
     print(
-        f"GW{meta['gw']} tiivistelmä kirjoitettu -> {output_path} | "
+        f"[{team_label}] GW{meta['gw']} tiivistelmä kirjoitettu -> {output_path} | "
         f"XI xP: {xi['total_xp_gw1']} | C: {xi['captain']} | "
         f"Bank: £{meta['bank']}m | FT: {meta['free_transfers']} | "
         f"Suositus: {'ROLL' if meta['roll_recommendation'] else 'SIIRTO'}"

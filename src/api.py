@@ -408,3 +408,17 @@ class FPLApiClient:
             if row.get("event") is not None
         }
         return chips_by_gw, event_transfers_by_gw
+
+    def fetch_entry_summary_optional(self, team_id: int) -> tuple[str, str]:
+        """Hakee valinnaisesti joukkueen ja managerin nimen tulosteen varmistukseksi."""
+        try:
+            raw = self._get_json(f"entry/{team_id}/")
+        except requests.RequestException:
+            return "", ""
+
+        team_name = str(raw.get("name") or "")
+        first = str(raw.get("player_first_name") or "").strip()
+        last = str(raw.get("player_last_name") or "").strip()
+        manager_name = f"{first} {last}".strip()
+        return team_name, manager_name
+

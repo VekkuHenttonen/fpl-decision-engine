@@ -2,22 +2,22 @@
   "meta": {
     "gw": 17,
     "horizon": 5,
-    "bank": 2.2,
-    "free_transfers": 1,
+    "bank": 0.9,
+    "free_transfers": 3,
     "roll_recommendation": false
   },
   "current_xi": {
-    "total_xp_gw1": 50.07,
+    "total_xp_gw1": 48.65,
     "starters": [
       {
-        "id": 496,
-        "player": "Kinsky",
-        "team": "TOT",
+        "id": 28,
+        "player": "Martinez",
+        "team": "CHE",
         "position": "GKP",
-        "xp_gw1": 3.57,
-        "xp_5gw": 15.8,
+        "xp_gw1": 3.59,
+        "xp_5gw": 15.97,
         "fixtures_gw1": [
-          "BOU (H)"
+          "COV (A)"
         ]
       },
       {
@@ -32,47 +32,36 @@
         ]
       },
       {
-        "id": 4,
-        "player": "Gabriel",
+        "id": 8,
+        "player": "Calafiori",
         "team": "ARS",
         "position": "DEF",
-        "xp_gw1": 3.91,
-        "xp_5gw": 17.92,
+        "xp_gw1": 3.81,
+        "xp_5gw": 17.51,
         "fixtures_gw1": [
           "CRY (A)"
         ]
       },
       {
-        "id": 566,
-        "player": "Silva",
-        "team": "BOU",
+        "id": 388,
+        "player": "Guéhi",
+        "team": "MCI",
         "position": "DEF",
-        "xp_gw1": 3.45,
-        "xp_5gw": 17.03,
+        "xp_gw1": 3.33,
+        "xp_5gw": 14.61,
         "fixtures_gw1": [
-          "TOT (A)"
+          "NEW (A)"
         ]
       },
       {
-        "id": 504,
-        "player": "Vuskovic",
-        "team": "BHA",
+        "id": 31,
+        "player": "Konsa",
+        "team": "ARS",
         "position": "DEF",
-        "xp_gw1": 3.28,
-        "xp_5gw": 14.16,
+        "xp_gw1": 3.29,
+        "xp_5gw": 15.29,
         "fixtures_gw1": [
-          "FUL (A)"
-        ]
-      },
-      {
-        "id": 480,
-        "player": "Gibbs-White",
-        "team": "NFO",
-        "position": "MID",
-        "xp_gw1": 4.76,
-        "xp_5gw": 20.69,
-        "fixtures_gw1": [
-          "MUN (A)"
+          "CRY (A)"
         ]
       },
       {
@@ -87,14 +76,25 @@
         ]
       },
       {
-        "id": 68,
-        "player": "Tavernier",
-        "team": "BOU",
+        "id": 40,
+        "player": "Rogers",
+        "team": "CHE",
         "position": "MID",
-        "xp_gw1": 3.81,
-        "xp_5gw": 19.88,
+        "xp_gw1": 4.03,
+        "xp_5gw": 18.61,
         "fixtures_gw1": [
-          "TOT (A)"
+          "COV (A)"
+        ]
+      },
+      {
+        "id": 453,
+        "player": "Barnes",
+        "team": "NEW",
+        "position": "MID",
+        "xp_gw1": 3.99,
+        "xp_5gw": 19.0,
+        "fixtures_gw1": [
+          "MCI (H)"
         ]
       },
       {
@@ -109,17 +109,6 @@
         ]
       },
       {
-        "id": 379,
-        "player": "Isak",
-        "team": "LIV",
-        "position": "FWD",
-        "xp_gw1": 4.03,
-        "xp_5gw": 19.44,
-        "fixtures_gw1": [
-          "HUL (A)"
-        ]
-      },
-      {
         "id": 166,
         "player": "N.Jackson",
         "team": "AVL",
@@ -129,53 +118,64 @@
         "fixtures_gw1": [
           "LEE (H)"
         ]
+      },
+      {
+        "id": 79,
+        "player": "Evanilson",
+        "team": "BOU",
+        "position": "FWD",
+        "xp_gw1": 3.33,
+        "xp_5gw": 17.31,
+        "fixtures_gw1": [
+          "TOT (A)"
+        ]
       }
     ],
     "captain": "Haaland (MCI)",
-    "vice_captain": "Gibbs-White (NFO)",
+    "vice_captain": "De Cuyper (BHA)",
     "bench_order": [
       {
-        "id": 497,
-        "player": "Dubravka",
-        "team": "TOT",
+        "id": 109,
+        "player": "Verbruggen",
+        "team": "BHA",
         "position": "GKP",
-        "xp_gw1": 0.0,
-        "xp_5gw": 0.0,
+        "xp_gw1": 3.5,
+        "xp_5gw": 15.16,
         "fixtures_gw1": [
-          "BOU (H)"
+          "FUL (A)"
         ]
       },
       {
-        "id": 334,
-        "player": "Muharemović",
-        "team": "LEE",
+        "id": 13,
+        "player": "Rice",
+        "team": "ARS",
+        "position": "MID",
+        "xp_gw1": 3.28,
+        "xp_5gw": 14.58,
+        "fixtures_gw1": [
+          "CRY (A)"
+        ]
+      },
+      {
+        "id": 358,
+        "player": "Kerkez",
+        "team": "LIV",
         "position": "DEF",
-        "xp_gw1": 3.09,
-        "xp_5gw": 15.17,
+        "xp_gw1": 3.24,
+        "xp_5gw": 14.1,
         "fixtures_gw1": [
-          "AVL (A)"
+          "HUL (A)"
         ]
       },
       {
-        "id": 290,
-        "player": "Slater",
-        "team": "HUL",
+        "id": 565,
+        "player": "M.Sangaré",
+        "team": "BRE",
         "position": "MID",
-        "xp_gw1": 2.61,
-        "xp_5gw": 11.71,
+        "xp_gw1": 2.7,
+        "xp_5gw": 11.81,
         "fixtures_gw1": [
-          "LIV (H)"
-        ]
-      },
-      {
-        "id": 601,
-        "player": "Williams-Barnett",
-        "team": "TOT",
-        "position": "MID",
-        "xp_gw1": 1.29,
-        "xp_5gw": 5.66,
-        "fixtures_gw1": [
-          "BOU (H)"
+          "IPS (A)"
         ]
       }
     ]
@@ -183,106 +183,106 @@
   "flags": [],
   "top_transfers_1ft": [
     {
-      "out": "Slater (HUL, MID)",
-      "in": "Barnes (NEW, MID)",
-      "cost_diff": 2.1,
-      "net_ev_5gw": 3.78,
-      "gw1_delta": 0.72
+      "out": "Rice (ARS, MID)",
+      "in": "Mbeumo (MUN, MID)",
+      "cost_diff": 0.1,
+      "net_ev_5gw": 6.79,
+      "gw1_delta": 1.38
     },
     {
-      "out": "Williams-Barnett (TOT, MID)",
-      "in": "Barnes (NEW, MID)",
-      "cost_diff": 2.2,
-      "net_ev_5gw": 3.78,
-      "gw1_delta": 0.72
+      "out": "Rice (ARS, MID)",
+      "in": "Gibbs-White (NFO, MID)",
+      "cost_diff": 0.6,
+      "net_ev_5gw": 6.0,
+      "gw1_delta": 1.47
     },
     {
-      "out": "Vuskovic (BHA, DEF)",
-      "in": "Bogle (LEE, DEF)",
-      "cost_diff": -0.7,
-      "net_ev_5gw": 3.35,
-      "gw1_delta": 0.6
+      "out": "Rice (ARS, MID)",
+      "in": "Ødegaard (ARS, MID)",
+      "cost_diff": -0.6,
+      "net_ev_5gw": 5.03,
+      "gw1_delta": 1.27
     },
     {
-      "out": "Muharemović (LEE, DEF)",
-      "in": "Bogle (LEE, DEF)",
-      "cost_diff": -0.4,
-      "net_ev_5gw": 3.29,
-      "gw1_delta": 0.6
+      "out": "Rice (ARS, MID)",
+      "in": "Tavernier (BOU, MID)",
+      "cost_diff": -0.6,
+      "net_ev_5gw": 4.96,
+      "gw1_delta": 0.53
     },
     {
-      "out": "N.Jackson (AVL, FWD)",
-      "in": "Calvert-Lewin (LEE, FWD)",
-      "cost_diff": -0.3,
-      "net_ev_5gw": 2.96,
-      "gw1_delta": 0.93
+      "out": "Rice (ARS, MID)",
+      "in": "Wirtz (LIV, MID)",
+      "cost_diff": 0.7,
+      "net_ev_5gw": 4.29,
+      "gw1_delta": 0.76
     }
   ],
   "top_transfers_hit": [
     {
       "out": [
-        "N.Jackson (AVL, FWD)",
-        "Slater (HUL, MID)"
+        "Rice (ARS, MID)",
+        "Guéhi (MCI, DEF)"
       ],
       "in": [
-        "Barry (EVE, FWD)",
-        "Mbeumo (MUN, MID)"
+        "Mbeumo (MUN, MID)",
+        "Bogle (LEE, DEF)"
       ],
-      "hit_cost": 4.0,
-      "net_ev_5gw": 4.47,
-      "payback_gws": 1.82
+      "hit_cost": 0.0,
+      "net_ev_5gw": 10.13,
+      "payback_gws": 0.0
     },
     {
       "out": [
-        "N.Jackson (AVL, FWD)",
-        "Williams-Barnett (TOT, MID)"
-      ],
-      "in": [
-        "Barry (EVE, FWD)",
-        "Mbeumo (MUN, MID)"
-      ],
-      "hit_cost": 4.0,
-      "net_ev_5gw": 4.47,
-      "payback_gws": 1.82
-    },
-    {
-      "out": [
-        "N.Jackson (AVL, FWD)",
-        "Slater (HUL, MID)"
-      ],
-      "in": [
-        "Calvert-Lewin (LEE, FWD)",
-        "Ødegaard (ARS, MID)"
-      ],
-      "hit_cost": 4.0,
-      "net_ev_5gw": 3.55,
-      "payback_gws": 2.23
-    },
-    {
-      "out": [
-        "N.Jackson (AVL, FWD)",
-        "Williams-Barnett (TOT, MID)"
-      ],
-      "in": [
-        "Calvert-Lewin (LEE, FWD)",
-        "Ødegaard (ARS, MID)"
-      ],
-      "hit_cost": 4.0,
-      "net_ev_5gw": 3.55,
-      "payback_gws": 2.23
-    },
-    {
-      "out": [
-        "Vuskovic (BHA, DEF)",
-        "Slater (HUL, MID)"
+        "Kerkez (LIV, DEF)",
+        "Rice (ARS, MID)"
       ],
       "in": [
         "Bogle (LEE, DEF)",
-        "Ødegaard (ARS, MID)"
+        "Mbeumo (MUN, MID)"
       ],
-      "hit_cost": 4.0,
-      "net_ev_5gw": 3.25,
-      "payback_gws": 2.5
+      "hit_cost": 0.0,
+      "net_ev_5gw": 10.13,
+      "payback_gws": 0.0
+    },
+    {
+      "out": [
+        "Konsa (ARS, DEF)",
+        "Rice (ARS, MID)"
+      ],
+      "in": [
+        "Bogle (LEE, DEF)",
+        "Mbeumo (MUN, MID)"
+      ],
+      "hit_cost": 0.0,
+      "net_ev_5gw": 10.0,
+      "payback_gws": 0.0
+    },
+    {
+      "out": [
+        "Rice (ARS, MID)",
+        "Evanilson (BOU, FWD)"
+      ],
+      "in": [
+        "Mbeumo (MUN, MID)",
+        "Calvert-Lewin (LEE, FWD)"
+      ],
+      "hit_cost": 0.0,
+      "net_ev_5gw": 9.78,
+      "payback_gws": 0.0
+    },
+    {
+      "out": [
+        "Rice (ARS, MID)",
+        "N.Jackson (AVL, FWD)"
+      ],
+      "in": [
+        "Mbeumo (MUN, MID)",
+        "Calvert-Lewin (LEE, FWD)"
+      ],
+      "hit_cost": 0.0,
+      "net_ev_5gw": 9.75,
+      "payback_gws": 0.0
     }
   ],
   "captain_options": [
@@ -292,13 +292,6 @@
       "ceiling_score": 7.96,
       "ownership": 78.7,
       "tag": "safe_ev"
-    },
-    {
-      "player": "Gibbs-White (NFO)",
-      "xp_gw1": 4.76,
-      "ceiling_score": 7.01,
-      "ownership": 14.5,
-      "tag": "differential"
     },
     {
       "player": "De Cuyper (BHA)",
@@ -313,6 +306,13 @@
       "ceiling_score": 6.45,
       "ownership": 49.9,
       "tag": "contender"
+    },
+    {
+      "player": "Martinez (CHE)",
+      "xp_gw1": 3.59,
+      "ceiling_score": 3.86,
+      "ownership": 3.2,
+      "tag": "differential"
     }
   ]
 }
