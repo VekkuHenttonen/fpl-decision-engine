@@ -1,0 +1,92 @@
+name: FPL Gameweek Brief
+
+on:
+  schedule:
+    # Tarkistaa päivittäin klo 12:00 UTC (klo 14:00 talviaika / 15:00 kesäaika Suomessa).
+    # Skripti ajaa täyden laskennan automaattisesti vain, kun seuraavaan FPL-deadlineen
+    # on <= 25 h (kattaa sekä viikonloppu- että arkikierrokset täsmälleen kerran per GW).
+    - cron: "0 12 * * *"
+  workflow_dispatch:
+    inputs:
+      free_transfers:
+        description: "Valinnainen FT-ylikirjoitus (1–5, jätä tyhjäksi automaattiselle päättelylle)"
+        required: false
+        type: string
+        default: ""
+      force_run:
+        description: "Ohita deadline-ikkuna ja generoi tiivistelmä heti"
+        required: false
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fpl-gameweek-brief
+  cancel-in-progress: false
+
+jobs:
+  generate-brief:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run unit tests
+        run: pytest -q
+
+      - name: Generate FPL Gameweek Brief
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          INPUT_FT: ${{ inputs.free_transfers }}
+          INPUT_FORCE: ${{ inputs.force_run }}
+        run: |
+          ARGS=(--summary-md "$GITHUB_STEP_SUMMARY")
+
+          if [ "$EVENT_NAME" = "schedule" ] || [ "$INPUT_FORCE" != "true" ]; then
+            ARGS+=(--only-before-deadline-hours 25 --skip-existing-gw)
+          fi
+
+          if [ -n "$INPUT_FT" ]; then
+            ARGS+=(--free-transfers "$INPUT_FT")
+          fi
+
+          python -m src.main "${ARGS[@]}"
+
+      - name: Upload gameweek_brief.json artifact
+        if: hashFiles('output/gameweek_brief.json') != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: fpl-gameweek-brief
+          path: output/gameweek_brief.json
+          retention-days: 30
+
+      - name: Commit updated gameweek_brief.json
+        run: |
+          if [ ! -f output/gameweek_brief.json ]; then
+            echo "Ei uutta gameweek_brief.json-tiedostoa."
+            exit 0
+          fi
+
+          if git diff --quiet -- output/gameweek_brief.json && [ -n "$(git ls-files output/gameweek_brief.json)" ]; then
+            echo "gameweek_brief.json ei muuttunut, ei commitia."
+            exit 0
+          fi
+
+          GW=$(python -c 'import json; print(json.load(open("output/gameweek_brief.json"))["meta"]["gw"])')
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add output/gameweek_brief.json
+          git commit -m "chore(fpl): päivitä GW${GW} gameweek_brief.json"
+          git push
