@@ -1,23 +1,23 @@
 {
   "meta": {
-    "gw": 18,
+    "gw": 19,
     "horizon": 5,
     "bank": 0.1,
-    "free_transfers": 2,
+    "free_transfers": 1,
     "roll_recommendation": false
   },
   "current_xi": {
-    "total_xp_gw1": 49.99,
+    "total_xp_gw1": 53.6,
     "starters": [
       {
-        "id": 109,
-        "player": "Verbruggen",
-        "team": "BHA",
+        "id": 28,
+        "player": "Martinez",
+        "team": "CHE",
         "position": "GKP",
-        "xp_gw1": 3.59,
-        "xp_5gw": 15.33,
+        "xp_gw1": 3.78,
+        "xp_5gw": 15.82,
         "fixtures_gw1": [
-          "TOT (A)"
+          "NEW (H)"
         ]
       },
       {
@@ -25,10 +25,21 @@
         "player": "De Cuyper",
         "team": "BHA",
         "position": "DEF",
-        "xp_gw1": 4.26,
-        "xp_5gw": 20.55,
+        "xp_gw1": 4.88,
+        "xp_5gw": 20.07,
         "fixtures_gw1": [
-          "TOT (A)"
+          "MUN (H)"
+        ]
+      },
+      {
+        "id": 330,
+        "player": "Bogle",
+        "team": "LEE",
+        "position": "DEF",
+        "xp_gw1": 4.62,
+        "xp_5gw": 18.92,
+        "fixtures_gw1": [
+          "EVE (H)"
         ]
       },
       {
@@ -36,54 +47,10 @@
         "player": "Calafiori",
         "team": "ARS",
         "position": "DEF",
-        "xp_gw1": 3.78,
-        "xp_5gw": 18.0,
+        "xp_gw1": 4.41,
+        "xp_5gw": 17.41,
         "fixtures_gw1": [
-          "FUL (A)"
-        ]
-      },
-      {
-        "id": 31,
-        "player": "Konsa",
-        "team": "ARS",
-        "position": "DEF",
-        "xp_gw1": 3.33,
-        "xp_5gw": 15.87,
-        "fixtures_gw1": [
-          "FUL (A)"
-        ]
-      },
-      {
-        "id": 15,
-        "player": "Ødegaard",
-        "team": "ARS",
-        "position": "MID",
-        "xp_gw1": 4.26,
-        "xp_5gw": 19.8,
-        "fixtures_gw1": [
-          "FUL (A)"
-        ]
-      },
-      {
-        "id": 40,
-        "player": "Rogers",
-        "team": "CHE",
-        "position": "MID",
-        "xp_gw1": 4.14,
-        "xp_5gw": 17.95,
-        "fixtures_gw1": [
-          "IPS (A)"
-        ]
-      },
-      {
-        "id": 453,
-        "player": "Barnes",
-        "team": "NEW",
-        "position": "MID",
-        "xp_gw1": 4.11,
-        "xp_5gw": 18.83,
-        "fixtures_gw1": [
-          "NFO (H)"
+          "IPS (H)"
         ]
       },
       {
@@ -91,10 +58,54 @@
         "player": "Groß",
         "team": "BHA",
         "position": "MID",
-        "xp_gw1": 3.97,
-        "xp_5gw": 20.15,
+        "xp_gw1": 5.05,
+        "xp_5gw": 20.63,
         "fixtures_gw1": [
-          "TOT (A)"
+          "MUN (H)"
+        ]
+      },
+      {
+        "id": 15,
+        "player": "Ødegaard",
+        "team": "ARS",
+        "position": "MID",
+        "xp_gw1": 4.79,
+        "xp_5gw": 19.29,
+        "fixtures_gw1": [
+          "IPS (H)"
+        ]
+      },
+      {
+        "id": 453,
+        "player": "Barnes",
+        "team": "NEW",
+        "position": "MID",
+        "xp_gw1": 4.14,
+        "xp_5gw": 19.16,
+        "fixtures_gw1": [
+          "CHE (A)"
+        ]
+      },
+      {
+        "id": 427,
+        "player": "Mbeumo",
+        "team": "MUN",
+        "position": "MID",
+        "xp_gw1": 4.13,
+        "xp_5gw": 20.23,
+        "fixtures_gw1": [
+          "BHA (A)"
+        ]
+      },
+      {
+        "id": 40,
+        "player": "Rogers",
+        "team": "CHE",
+        "position": "MID",
+        "xp_gw1": 4.07,
+        "xp_5gw": 17.5,
+        "fixtures_gw1": [
+          "NEW (H)"
         ]
       },
       {
@@ -102,10 +113,10 @@
         "player": "Haaland",
         "team": "MCI",
         "position": "FWD",
-        "xp_gw1": 5.34,
-        "xp_5gw": 22.27,
+        "xp_gw1": 4.7,
+        "xp_5gw": 21.14,
         "fixtures_gw1": [
-          "EVE (A)"
+          "TOT (H)"
         ]
       },
       {
@@ -113,10 +124,36 @@
         "player": "Evanilson",
         "team": "BOU",
         "position": "FWD",
-        "xp_gw1": 4.06,
-        "xp_5gw": 17.15,
+        "xp_gw1": 3.96,
+        "xp_5gw": 17.55,
         "fixtures_gw1": [
-          "CRY (A)"
+          "AVL (H)"
+        ]
+      }
+    ],
+    "captain": "Groß (BHA)",
+    "vice_captain": "De Cuyper (BHA)",
+    "bench_order": [
+      {
+        "id": 109,
+        "player": "Verbruggen",
+        "team": "BHA",
+        "position": "GKP",
+        "xp_gw1": 3.36,
+        "xp_5gw": 14.96,
+        "fixtures_gw1": [
+          "MUN (H)"
+        ]
+      },
+      {
+        "id": 31,
+        "player": "Konsa",
+        "team": "ARS",
+        "position": "DEF",
+        "xp_gw1": 3.89,
+        "xp_5gw": 15.47,
+        "fixtures_gw1": [
+          "IPS (H)"
         ]
       },
       {
@@ -124,47 +161,10 @@
         "player": "N.Jackson",
         "team": "AVL",
         "position": "FWD",
-        "xp_gw1": 3.82,
-        "xp_5gw": 17.9,
+        "xp_gw1": 3.63,
+        "xp_5gw": 18.32,
         "fixtures_gw1": [
-          "LIV (H)"
-        ]
-      }
-    ],
-    "captain": "Haaland (MCI)",
-    "vice_captain": "Ødegaard (ARS)",
-    "bench_order": [
-      {
-        "id": 28,
-        "player": "Martinez",
-        "team": "CHE",
-        "position": "GKP",
-        "xp_gw1": 3.55,
-        "xp_5gw": 15.78,
-        "fixtures_gw1": [
-          "IPS (A)"
-        ]
-      },
-      {
-        "id": 156,
-        "player": "Neto",
-        "team": "CHE",
-        "position": "MID",
-        "xp_gw1": 3.73,
-        "xp_5gw": 16.26,
-        "fixtures_gw1": [
-          "IPS (A)"
-        ]
-      },
-      {
-        "id": 388,
-        "player": "Guéhi",
-        "team": "MCI",
-        "position": "DEF",
-        "xp_gw1": 3.28,
-        "xp_5gw": 13.92,
-        "fixtures_gw1": [
-          "EVE (A)"
+          "BOU (A)"
         ]
       },
       {
@@ -172,98 +172,91 @@
         "player": "Kerkez",
         "team": "LIV",
         "position": "DEF",
-        "xp_gw1": 0.0,
-        "xp_5gw": 0.0,
+        "xp_gw1": 3.5,
+        "xp_5gw": 13.96,
         "fixtures_gw1": [
-          "AVL (A)"
+          "COV (H)"
         ]
       }
     ]
   },
-  "flags": [
-    {
-      "player": "Kerkez (LIV)",
-      "status": "s",
-      "chance": 0,
-      "news": "Suspended until 2 Jan"
-    }
-  ],
+  "flags": [],
   "top_transfers_1ft": [
     {
       "out": "Rogers (CHE, MID)",
       "in": "Gibbs-White (NFO, MID)",
       "cost_diff": 0.1,
-      "net_ev_5gw": 3.79,
-      "gw1_delta": 0.51
+      "net_ev_5gw": 4.05,
+      "gw1_delta": 1.56
     },
     {
-      "out": "Guéhi (MCI, DEF)",
-      "in": "Bogle (LEE, DEF)",
-      "cost_diff": -0.9,
-      "net_ev_5gw": 3.37,
-      "gw1_delta": 1.09
-    },
-    {
-      "out": "Kerkez (LIV, DEF)",
-      "in": "Bogle (LEE, DEF)",
-      "cost_diff": -0.3,
-      "net_ev_5gw": 3.37,
-      "gw1_delta": 1.09
+      "out": "Evanilson (BOU, FWD)",
+      "in": "Calvert-Lewin (LEE, FWD)",
+      "cost_diff": 0.1,
+      "net_ev_5gw": 2.4,
+      "gw1_delta": 0.8
     },
     {
       "out": "Rogers (CHE, MID)",
-      "in": "Mbeumo (MUN, MID)",
-      "cost_diff": -0.3,
-      "net_ev_5gw": 2.91,
-      "gw1_delta": 0.78
+      "in": "Tavernier (BOU, MID)",
+      "cost_diff": -1.2,
+      "net_ev_5gw": 1.87,
+      "gw1_delta": 0.38
     },
     {
-      "out": "Neto (CHE, MID)",
-      "in": "Tavernier (BOU, MID)",
+      "out": "N.Jackson (AVL, FWD)",
+      "in": "Calvert-Lewin (LEE, FWD)",
+      "cost_diff": -0.4,
+      "net_ev_5gw": 1.74,
+      "gw1_delta": 0.8
+    },
+    {
+      "out": "Kerkez (LIV, DEF)",
+      "in": "Silva (BOU, DEF)",
       "cost_diff": 0.1,
-      "net_ev_5gw": 2.85,
-      "gw1_delta": 0.89
+      "net_ev_5gw": 1.62,
+      "gw1_delta": 0.0
     }
   ],
   "top_transfers_hit": [
     {
       "out": [
-        "Guéhi (MCI, DEF)",
-        "Neto (CHE, MID)"
+        "Rogers (CHE, MID)",
+        "N.Jackson (AVL, FWD)"
       ],
       "in": [
-        "Bogle (LEE, DEF)",
-        "Mbeumo (MUN, MID)"
+        "Gibbs-White (NFO, MID)",
+        "Calvert-Lewin (LEE, FWD)"
       ],
-      "hit_cost": 0.0,
-      "net_ev_5gw": 7.2,
-      "payback_gws": 0.0
+      "hit_cost": 4.0,
+      "net_ev_5gw": 1.85,
+      "payback_gws": 3.18
     },
     {
       "out": [
         "Rogers (CHE, MID)",
-        "Guéhi (MCI, DEF)"
+        "Haaland (MCI, FWD)"
       ],
       "in": [
-        "Gibbs-White (NFO, MID)",
-        "Bogle (LEE, DEF)"
+        "B.Fernandes (MUN, MID)",
+        "Isak (LIV, FWD)"
       ],
-      "hit_cost": 0.0,
-      "net_ev_5gw": 7.13,
-      "payback_gws": 0.0
+      "hit_cost": 4.0,
+      "net_ev_5gw": 1.62,
+      "payback_gws": 3.24
     },
     {
       "out": [
-        "Kerkez (LIV, DEF)",
-        "Rogers (CHE, MID)"
+        "Rogers (CHE, MID)",
+        "Verbruggen (BHA, GKP)"
       ],
       "in": [
-        "Bogle (LEE, DEF)",
-        "Gibbs-White (NFO, MID)"
+        "Gibbs-White (NFO, MID)",
+        "Kinsky (TOT, GKP)"
       ],
-      "hit_cost": 0.0,
-      "net_ev_5gw": 7.13,
-      "payback_gws": 0.0
+      "hit_cost": 4.0,
+      "net_ev_5gw": 1.44,
+      "payback_gws": 3.55
     },
     {
       "out": [
@@ -272,53 +265,53 @@
       ],
       "in": [
         "Gibbs-White (NFO, MID)",
-        "Calvert-Lewin (LEE, FWD)"
+        "Barry (EVE, FWD)"
       ],
-      "hit_cost": 0.0,
-      "net_ev_5gw": 6.41,
-      "payback_gws": 0.0
+      "hit_cost": 4.0,
+      "net_ev_5gw": 1.33,
+      "payback_gws": 3.27
     },
     {
       "out": [
-        "N.Jackson (AVL, FWD)",
-        "Neto (CHE, MID)"
+        "Rogers (CHE, MID)",
+        "Kerkez (LIV, DEF)"
       ],
       "in": [
-        "Barry (EVE, FWD)",
-        "Gibbs-White (NFO, MID)"
+        "Gibbs-White (NFO, MID)",
+        "Van Hecke (TOT, DEF)"
       ],
-      "hit_cost": 0.0,
-      "net_ev_5gw": 6.4,
-      "payback_gws": 0.0
+      "hit_cost": 4.0,
+      "net_ev_5gw": 1.3,
+      "payback_gws": 3.85
     }
   ],
   "captain_options": [
     {
-      "player": "Haaland (MCI)",
-      "xp_gw1": 5.34,
-      "ceiling_score": 8.17,
-      "ownership": 79.2,
+      "player": "Groß (BHA)",
+      "xp_gw1": 5.05,
+      "ceiling_score": 7.51,
+      "ownership": 49.3,
       "tag": "safe_ev"
     },
     {
-      "player": "Ødegaard (ARS)",
-      "xp_gw1": 4.26,
-      "ceiling_score": 5.98,
-      "ownership": 21.2,
-      "tag": "contender"
-    },
-    {
       "player": "De Cuyper (BHA)",
-      "xp_gw1": 4.26,
-      "ceiling_score": 5.84,
-      "ownership": 56.3,
+      "xp_gw1": 4.88,
+      "ceiling_score": 7.15,
+      "ownership": 56.9,
+      "tag": "high_ceiling"
+    },
+    {
+      "player": "Ødegaard (ARS)",
+      "xp_gw1": 4.79,
+      "ceiling_score": 6.9,
+      "ownership": 22.7,
       "tag": "contender"
     },
     {
-      "player": "Neto (CHE)",
-      "xp_gw1": 3.73,
-      "ceiling_score": 5.05,
-      "ownership": 5.9,
+      "player": "Bogle (LEE)",
+      "xp_gw1": 4.62,
+      "ceiling_score": 6.11,
+      "ownership": 13.1,
       "tag": "differential"
     }
   ]
